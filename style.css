@@ -1,0 +1,73 @@
+body {
+  background: #282c34;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.container {
+  background: #3b3f47;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 350px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 600;
+}
+input[type="number"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 1em;
+}
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.checkbox-group label {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+button {
+  margin-top: 25px;
+  width: 100%;
+  background: #61dafb;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1em;
+  color: #282c34;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #21a1f1;
+}
+#result {
+  margin-top: 20px;
+  background: #1c1f26;
+  padding: 14px;
+  border-radius: 6px;
+  user-select: all;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.2em;
+  text-align: center;
+  word-break: break-all;
+}
